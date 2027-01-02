@@ -45,7 +45,7 @@ gem "platform_agent"
 gem "thruster"
 
 group :development, :test do
-  gem "debug"
+  gem "debug", "~> 1.13"
   gem "rubocop-rails-omakase", require: false
   gem "faker", require: false
   gem "brakeman", require: false
